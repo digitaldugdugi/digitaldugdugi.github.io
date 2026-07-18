@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="arctic">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SWTCH FT-960 — Built for the Elements</title>
+  <meta name="description" content="The SWTCH FT-960 tactical watch. One scroll, the whole story. Demo landing page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark mono">FT-960</div>
+    <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+    <div class="loader-pct mono" id="loaderPct">0%</div>
+  </div>
+
+  <!-- ===== Four fixed corner elements ===== -->
+  <a class="fx fx-tl nav-logo" href="#top" id="logoBtn" aria-label="SWTCH — back to start">
+    SWTCH<span class="nav-logo-dot">.</span>
+  </a>
+
+  <button class="fx fx-tr btn btn-cta" id="grabCta" type="button">
+    Grab &amp; Go
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </button>
+
+  <button class="fx fx-bl glass fx-customize" id="customizeCta" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+      <path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3"/>
+      <circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="17" r="2"/>
+    </svg>
+    Customize
+  </button>
+
+  <div class="fx fx-br glass fx-clan" id="clanDock">
+    <button class="fx-close" id="clanClose" type="button" aria-label="Hide community preview">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="fx-thumb" id="clanThumb" type="button" aria-label="Go to community section">
+      <img src="community-poster.jpg" alt="" />
+      <span class="play-mini" aria-hidden="true"></span>
+    </button>
+    <button class="fx-join" id="clanJoin" type="button">Join the clan</button>
+  </div>
+
+  <!-- The whole page lives in one scroll-scrubbed experience -->
+  <section class="scrub" id="scrub">
+    <div class="scrub-sticky">
+      <canvas id="seq" aria-label="360-degree rotating view of the SWTCH FT-960 watch"></canvas>
+      <video class="scrub-fallback" id="fallbackVideo" src="watch.mp4" muted playsinline loop hidden></video>
+
+      <!-- STAGE 1 · HERO -->
+      <div class="overlay stage-hero" data-from="0" data-to="0.12">
+        <p class="kicker mono glass-chip">FT-960 &nbsp;/&nbsp; TACTICAL SERIES</p>
+        <div class="wordmark" aria-label="SWTCH">
+          <span>SW</span><span class="wordmark-t">T</span><span class="wordmark-gap" aria-hidden="true"></span><span>CH</span>
+        </div>
+        <div class="hero-foot">
+          <p class="one-liner">Stay connected when you move</p>
+          <div class="scroll-hint" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- STAGE 2 · FEATURES — for the commuters -->
+      <div class="overlay stage-features" data-from="0.18" data-to="0.48">
+        <div class="stage-head">
+          <p class="kicker mono">01 / FEATURES</p>
+          <h2>For the<br />commuters.</h2>
+          <p class="stage-sub">Tap a marker to inspect.</p>
+        </div>
+
+        <!-- Feature markers with glowing dots -->
+        <div class="marker m1">
+          <button class="dot" type="button" aria-label="Sapphire display"></button>
+          <div class="info-card glass">
+            <p class="mono info-label">DISPLAY</p>
+            <h4>Sapphire MIP panel</h4>
+            <p>Always-on, glare-free. Readable mid-sprint to the 8:04 express.</p>
+          </div>
+        </div>
+        <div class="marker m2 open">
+          <button class="dot" type="button" aria-label="Chrono dial"></button>
+          <div class="info-card glass">
+            <p class="mono info-label">CHRONO</p>
+            <h4>Transit chrono</h4>
+            <p>Sub-dial tracks your door-to-platform time. Beat yesterday's run.</p>
+          </div>
+        </div>
+        <div class="marker m3">
+          <button class="dot" type="button" aria-label="Sensor crown"></button>
+          <div class="info-card glass card-left">
+            <p class="mono info-label">SENSORS</p>
+            <h4>Weather crown</h4>
+            <p>Barometer nudges you 40 min before the rain hits your route.</p>
+          </div>
+        </div>
+        <div class="marker m4">
+          <button class="dot" type="button" aria-label="Tactile keys"></button>
+          <div class="info-card glass">
+            <p class="mono info-label">CONTROLS</p>
+            <h4>Glove-proof keys</h4>
+            <p>Oversized tactile buttons — works with winter gloves and coffee in hand.</p>
+          </div>
+        </div>
+        <div class="marker m5">
+          <button class="dot" type="button" aria-label="Mode key"></button>
+          <div class="info-card glass">
+            <p class="mono info-label">MODES</p>
+            <h4>One-press modes</h4>
+            <p>Commute, gym, night — cycle full profiles with a single press.</p>
+          </div>
+        </div>
+        <div class="marker m6">
+          <button class="dot" type="button" aria-label="Strap"></button>
+          <div class="info-card glass card-left">
+            <p class="mono info-label">STRAP</p>
+            <h4>Vent-flow strap</h4>
+            <p>Bio-resin links breathe on packed platforms. Quick-release, 24 mm.</p>
+          </div>
+        </div>
+
+        <!-- Mood / theme tabbed slider — also themes the whole site -->
+        <div class="theme-dock glass">
+          <div class="theme-track-clip">
+            <div class="theme-track" id="themeTrack">
+              <div class="theme-slide">
+                <p class="mono theme-num">THEME 01</p>
+                <h4>Arctic</h4>
+                <p>Clean whiteout with a flare of ember — the daylight commuter.</p>
+              </div>
+              <div class="theme-slide">
+                <p class="mono theme-num">THEME 02</p>
+                <h4>Forest</h4>
+                <p>Sage and moss tones — trades the platform for the trailhead.</p>
+              </div>
+              <div class="theme-slide">
+                <p class="mono theme-num">THEME 03</p>
+                <h4>Ocean</h4>
+                <p>Deep-water blues for tide-calm, night-shift focus.</p>
+              </div>
+            </div>
+          </div>
+          <div class="theme-tabs" id="themeTabs" role="tablist" aria-label="Site & watch themes">
+            <button role="tab" aria-selected="true" type="button"><span class="swatch" style="--c1:#f0ece5; --c2:#e8641f"></span>Arctic</button>
+            <button role="tab" aria-selected="false" type="button"><span class="swatch" style="--c1:#5c6350; --c2:#8faa6e"></span>Forest</button>
+            <button role="tab" aria-selected="false" type="button"><span class="swatch" style="--c1:#3a4460; --c2:#5b8ac9"></span>Ocean</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STAGE 3 · COMMUNITY — join the clan -->
+      <div class="overlay stage-community" data-from="0.55" data-to="0.78">
+        <div class="community-left">
+          <p class="kicker mono">02 / COMMUNITY</p>
+          <h2>Join the clan.</h2>
+          <div class="accordion glass" id="accordion">
+            <div class="acc-item is-open">
+              <button class="acc-head" type="button" aria-expanded="true">
+                <span class="mono acc-num">A</span>Clan runs
+                <span class="acc-icon" aria-hidden="true"></span>
+              </button>
+              <div class="acc-body"><p>Weekly city runs in 14 cities. Your FT-960 checks you in at the meet point — last one there buys the coffee.</p></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head" type="button" aria-expanded="false">
+                <span class="mono acc-num">B</span>Mod nights
+                <span class="acc-icon" aria-hidden="true"></span>
+              </button>
+              <div class="acc-body"><p>Monthly strap-and-bezel swap sessions. Bring your watch, leave with someone else's colorway.</p></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head" type="button" aria-expanded="false">
+                <span class="mono acc-num">C</span>Field tests
+                <span class="acc-icon" aria-hidden="true"></span>
+              </button>
+              <div class="acc-body"><p>Beta firmware drops go to the clan first. 12,000 testers shaped the FT-960 you're looking at.</p></div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head" type="button" aria-expanded="false">
+                <span class="mono acc-num">D</span>Trade &amp; style
+                <span class="acc-icon" aria-hidden="true"></span>
+              </button>
+              <div class="acc-body"><p>A member marketplace for rare straps, retired bezels and one-off style cards.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-right">
+          <div class="video-frame glass">
+            <video id="clanVideo" src="community.mp4" poster="community-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <button class="video-play" id="clanPlay" type="button" aria-label="Play clan film"><span class="play-tri" aria-hidden="true"></span></button>
+            <div class="video-tag">
+              <span class="mono">SWTCH CLAN · S02</span>
+              <span class="video-live"><span class="live-dot" aria-hidden="true"></span>2,140 online</span>
+            </div>
+          </div>
+          <a class="btn btn-glass" href="#">Join the clan — it's free</a>
+        </div>
+      </div>
+
+      <!-- STAGE 4 · GRAB & GO — always ready -->
+      <div class="overlay stage-grab" data-from="0.86" data-to="1">
+        <div class="grab-wrap">
+          <p class="kicker mono">03 / GRAB &amp; GO</p>
+          <h2>Always ready.</h2>
+          <form class="booking glass" id="booking">
+            <p class="mono booking-label">START YOUR BOOKING</p>
+
+            <fieldset class="opt-group">
+              <legend class="opt-legend">Colorway</legend>
+              <div class="opt-row" id="colorOpts">
+                <button class="opt is-active" type="button"><span class="swatch" style="--c1:#f0ece5; --c2:#e8641f"></span>Arctic</button>
+                <button class="opt" type="button"><span class="swatch" style="--c1:#5c6350; --c2:#8faa6e"></span>Forest</button>
+                <button class="opt" type="button"><span class="swatch" style="--c1:#3a4460; --c2:#5b8ac9"></span>Ocean</button>
+              </div>
+            </fieldset>
+
+            <fieldset class="opt-group">
+              <legend class="opt-legend">Strap size</legend>
+              <div class="opt-row" id="sizeOpts">
+                <button class="opt" type="button">S</button>
+                <button class="opt is-active" type="button">M</button>
+                <button class="opt" type="button">L</button>
+              </div>
+            </fieldset>
+
+            <label class="phone-label" for="phone">Phone — we'll call to confirm</label>
+            <div class="phone-row">
+              <input class="phone-input" id="phone" type="tel" inputmode="tel" placeholder="+1 (555) 000-0000" autocomplete="off" />
+              <button class="btn" id="bookBtn" type="submit">Book yours</button>
+            </div>
+            <p class="booking-note" id="bookingNote"><span class="mono">$289</span> · free returns · 5-year guarantee</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>SWTCH is a fictional demo brand. Community film: Pexels free stock.</span>
+    <span class="mono">© 2026 SWTCH LABS</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
