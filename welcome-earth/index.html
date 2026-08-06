@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="welearthcome — a scroll-led story about the one planet we share." />
+    <title>welearthcome — one shared orbit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="world-film" aria-hidden="true">
+      <video id="world-film" muted playsinline preload="auto">
+        <source src="create_a_rotating_earth_super.mp4" type="video/mp4" />
+      </video>
+      <div class="world-film-shade"></div>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="welearthcome home">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span>we<span>l</span>earth<span>come</span></span>
+      </a>
+      <div class="header-tools">
+        <nav class="chapter-nav" aria-label="Page sections">
+          <button class="nav-item is-active" data-jump="0" type="button"><span>01</span> Now</button>
+          <button class="nav-item" data-jump=".18" type="button"><span>02</span> Then</button>
+          <button class="nav-item" data-jump=".55" type="button"><span>03</span> Change</button>
+          <button class="nav-item" data-jump=".9" type="button"><span>04</span> Together</button>
+        </nav>
+        <a class="header-action" href="#together">Join in <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot"></span> LIVE ON ONE SHARED ORBIT</p>
+          <h1 id="hero-title">There is no<br /><em>away.</em></h1>
+          <div class="hero-bottom">
+            <p>Every breath, river and decision reaches further than we think. Scroll into the last 100 years of our only home.</p>
+            <button class="round-scroll" data-jump=".04" type="button" aria-label="Begin Earth's story">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6.5 13.5 12 19l5.5-5.5" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>04</span></div>
+      </section>
+
+      <section class="indicators" aria-labelledby="indicators-title">
+        <div class="section-intro">
+          <p class="eyebrow">A PLANETARY PULSE · 2024 DATA</p>
+          <h2 id="indicators-title">The numbers are vast.<br />The response can be <em>personal.</em></h2>
+          <p class="section-note">A small, factual snapshot of the conditions we share. Every number is an invitation to look closer.</p>
+        </div>
+        <div class="kpi-stack">
+          <article class="glass-card kpi-card" data-tilt>
+            <div class="kpi-icon"><i data-lucide="users-round"></i></div>
+            <p>People sharing this home</p>
+            <strong>8.2<span>B</span></strong>
+            <a href="https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/" target="_blank" rel="noreferrer">UN Population Prospects <span>↗</span></a>
+          </article>
+          <article class="glass-card kpi-card" data-tilt>
+            <div class="kpi-icon"><i data-lucide="wind"></i></div>
+            <p>Breathing above WHO guidelines</p>
+            <strong>99<span>%</span></strong>
+            <a href="https://www.who.int/news/item/26-05-2025-seventy-eighth-world-health-assembly---daily-update--26-may-2025" target="_blank" rel="noreferrer">WHO air quality update <span>↗</span></a>
+          </article>
+          <article class="glass-card kpi-card" data-tilt>
+            <div class="kpi-icon"><i data-lucide="sprout"></i></div>
+            <p>Species facing extinction</p>
+            <strong>1<span>M</span></strong>
+            <a href="https://www.ipbes.net/global-assessment" target="_blank" rel="noreferrer">IPBES global assessment <span>↗</span></a>
+          </article>
+          <article class="glass-card kpi-card" data-tilt>
+            <div class="kpi-icon"><i data-lucide="cloud"></i></div>
+            <p>Global atmospheric CO₂</p>
+            <strong>422.8<span> ppm</span></strong>
+            <a href="https://prod-01-asg-www-climate.woc.noaa.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide" target="_blank" rel="noreferrer">NOAA global monitoring <span>↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-track" id="story" aria-label="Earth changes over a century">
+        <div class="story-canvas">
+          <div class="story-shade"></div>
+          <div class="orbital-grid" aria-hidden="true"></div>
+          <div class="story-progress" aria-hidden="true"><span></span></div>
+          <p class="scroll-state"><span class="state-dot"></span><span id="scroll-state">SCROLL TO EXPLORE</span></p>
+
+          <div class="story-copy">
+            <p class="story-year" id="story-year">1924</p>
+            <p class="story-kicker" id="story-kicker">ONE SMALL, BLUE WORLD</p>
+            <h2 id="story-title">Before the<br /><em>great acceleration.</em></h2>
+            <p class="story-body" id="story-body">The planet held just under two billion people. Its systems looked inexhaustible. They never were.</p>
+            <a class="source-chip" id="story-source" href="https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/" target="_blank" rel="noreferrer">Data notes <span>↗</span></a>
+          </div>
+          <aside class="timeline-media" id="timeline-media" aria-label="Story chapter context">
+            <div class="timeline-feature glass-surface">
+              <img id="timeline-image" src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=85" alt="Earth seen from the edge of space" />
+              <video id="timeline-video" muted loop playsinline preload="metadata" hidden aria-label="Moving Earth visual">
+                <source src="create_a_rotating_earth_super.mp4" type="video/mp4" />
+              </video>
+              <div class="timeline-feature-shade"></div>
+              <div class="timeline-feature-meta"><span id="timeline-media-label">ARCHIVE / 1924</span><i data-lucide="scan-line"></i></div>
+            </div>
+            <div class="timeline-bento">
+              <article class="timeline-stat glass-surface">
+                <span id="timeline-stat-label">PEOPLE, C. 1924</span>
+                <strong id="timeline-stat-value">~2B</strong>
+              </article>
+              <article class="timeline-note glass-surface">
+                <i data-lucide="sparkle"></i>
+                <p id="timeline-note">The scale of our choices was beginning to change.</p>
+              </article>
+              <a class="timeline-read glass-surface" id="timeline-read" href="https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/" target="_blank" rel="noreferrer">
+                <span id="timeline-read-label">EXPLORE THE DATA</span><i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </aside>
+          <div class="story-counter" aria-hidden="true"><span id="story-count">01</span><i></i><span>06</span></div>
+
+          <ol class="timeline" aria-label="Century timeline">
+            <li class="is-active" data-jump=".03"><button type="button"><b>1924</b><span>Beginnings</span></button></li>
+            <li data-jump=".2"><button type="button"><b>1958</b><span>Signals</span></button></li>
+            <li data-jump=".38"><button type="button"><b>1972</b><span>Perspective</span></button></li>
+            <li data-jump=".56"><button type="button"><b>1987</b><span>Proof</span></button></li>
+            <li data-jump=".74"><button type="button"><b>2000</b><span>Acceleration</span></button></li>
+            <li data-jump=".92"><button type="button"><b>2024</b><span>Our moment</span></button></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="together" id="together" aria-labelledby="together-title">
+        <div class="together-top">
+          <p class="eyebrow"><span class="pulse-dot"></span> A WELCOME, NOT A FINISH LINE</p>
+          <div class="orbit-seal" aria-hidden="true"><span>WE · EARTH · COME ·</span><i data-lucide="sparkles"></i></div>
+        </div>
+        <h2 id="together-title">Welcome to<br /><span>welearthcome.</span></h2>
+        <div class="together-lower">
+          <p>We’re a growing community of people making small, real moves toward a more generous planet. Less perfection. More participation.</p>
+          <a class="join-button" href="mailto:hello@welearthcome.org?subject=I%20want%20to%20join%20welearthcome">
+            <span>Find your small step</span><i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+        <div class="principles" aria-label="Community principles">
+          <span><i data-lucide="heart-handshake"></i> Share what works</span>
+          <span><i data-lucide="rotate-ccw"></i> Start again, often</span>
+          <span><i data-lucide="globe-2"></i> Think beyond ourselves</span>
+        </div>
+        <div class="community-feed glass-surface">
+          <div class="feed-head">
+            <div>
+              <p class="eyebrow"><span class="pulse-dot"></span> FROM THE COMMUNITY</p>
+              <p>Small things in motion, shared by people making room for better.</p>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" data-carousel="previous" aria-label="Previous community post"><i data-lucide="arrow-left"></i></button>
+              <button type="button" data-carousel="next" aria-label="Next community post"><i data-lucide="arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="feed-rail" id="community-feed" tabindex="0" aria-label="Community media posts">
+            <article class="feed-card feed-reel">
+              <video muted loop playsinline autoplay preload="metadata" poster="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85">
+                <source src="create_a_rotating_earth_super.mp4" type="video/mp4" />
+              </video>
+              <div class="feed-play"><i data-lucide="play"></i></div>
+              <div class="feed-meta"><span>FIELD NOTE 01</span><strong>0:10</strong></div>
+              <p>“A tiny ritual: ten minutes outside, no matter the weather.”</p>
+            </article>
+            <article class="feed-card">
+              <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=900&q=85" alt="Green leaves growing in sunlight" />
+              <div class="feed-meta"><span>GROW / SHARE</span><strong>↗</strong></div>
+              <p>“We turned a spare windowsill into a mini seed library.”</p>
+            </article>
+            <article class="feed-card">
+              <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=85" alt="Sunlight reaching an ocean shoreline" />
+              <div class="feed-meta"><span>BLUE MINUTE</span><strong>↗</strong></div>
+              <p>“The shoreline cleanup was smaller than last time. That felt good.”</p>
+            </article>
+            <article class="feed-card">
+              <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=900&q=85" alt="Wind turbines in a green field" />
+              <div class="feed-meta"><span>BRIGHT IDEA</span><strong>↗</strong></div>
+              <p>“We started a neighbourhood switch-off hour — and made it a picnic.”</p>
+            </article>
+          </div>
+          <p class="unsplash-credit">Sample community imagery via <a href="https://unsplash.com/" target="_blank" rel="noreferrer">Unsplash ↗</a></p>
+        </div>
+        <form class="community-chat glass-surface" id="community-chat">
+          <span class="chat-orbit"><i data-lucide="message-circle-heart"></i></span>
+          <label class="sr-only" for="community-message">Talk to the community</label>
+          <input id="community-message" type="text" maxlength="180" autocomplete="off" placeholder="Share a small step or ask the community…" />
+          <button type="submit" aria-label="Send message"><i data-lucide="arrow-up"></i></button>
+          <span class="chat-feedback" aria-live="polite"></span>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>we<span>l</span>earth<span>come</span></span></a>
+      <p>Built around a single, shared idea: better is a direction.</p>
+      <a href="#top">Back to orbit <span>↑</span></a>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
